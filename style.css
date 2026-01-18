@@ -1,0 +1,9 @@
+.slide{
+    width: 300px;
+    height: 200px;
+    display: none;
+}
+.slide.active{
+    display: block;
+
+}
